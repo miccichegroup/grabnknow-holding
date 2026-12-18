@@ -270,3 +270,15 @@ nav.menu { min-width: 0; }
 .wrap, section, footer { min-width: 0; }
 .card, .codebox, form { max-width: 100%; }
 h1, h2, h3, p, li, label { overflow-wrap: break-word; }
+
+/* holding: one navy and orange look on every page */
+html,body{background:#14202B;color:#fff}
+:root{--ink:#fff;--ink-soft:#c9d3dc;--line:#2c4256;--paper:#14202B}
+p.note,.note{color:#c9d3dc !important}
+*{border-color:#2c4256}
+h1,h2,h3,h4,p,li,td,th,dt,dd,strong,label{color:#fff}
+a{color:#F26A1B}
+.card,.num,.chips span{background:#1d2e3d;border-color:#2c4256;color:#fff}
+.note,.small{color:#c9d3dc}
+section{border-color:#2c4256}
+table{color:#fff}
