@@ -1,29 +1,28 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#14202B"><meta name="robots" content="noindex"><title>Get the Grab N Know app</title>
+<meta name="theme-color" content="#14202B"><meta name="robots" content="noindex"><title>Get the free Grab N Know app</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#14202B;color:#fff;font-family:Poppins,system-ui,-apple-system,Segoe UI,Arial,sans-serif;padding:28px 20px;text-align:center}
-main{max-width:520px;margin:0 auto}.s{font-size:1.2rem;margin:0}.b{font-size:3.2rem;font-weight:800;color:#F26A1B;margin:0 0 18px;line-height:1}
-h1{font-size:1.5rem;margin:0 0 8px}p{line-height:1.5}.tag{display:inline-block;background:#F26A1B;border-radius:6px;padding:3px 10px;font-size:.85rem;margin-bottom:16px}
+*{box-sizing:border-box}html,body{background:#14202B}body{margin:0;color:#fff;font-family:Poppins,system-ui,-apple-system,Segoe UI,Arial,sans-serif;padding:28px 20px;text-align:center;position:relative;overflow-x:hidden;min-height:100vh}
+main{max-width:520px;margin:0 auto;position:relative;z-index:1}.s{font-size:1.2rem;margin:0}.b{font-size:3.2rem;font-weight:800;color:#F26A1B;margin:0 0 14px;line-height:1}
+h1{font-size:1.6rem;margin:0 0 6px}p{line-height:1.5}.free{display:inline-block;background:#F26A1B;font-weight:800;letter-spacing:.05em;padding:4px 16px;border-radius:8px;margin:0 0 12px}
 .dev{background:#1d2e3d;border-radius:12px;padding:14px;margin:12px 0}.dev.me{outline:3px solid #F26A1B}
 .btn{display:block;padding:14px;border-radius:10px;font-weight:700;font-size:1.1rem;text-decoration:none;background:#F26A1B;color:#fff}
-.off{background:#33475a;color:#c9d3dc}.small{font-size:.9rem;color:#c9d3dc;margin:8px 0 0}a{color:#F26A1B}
-</style></head><body><main>
+.off{background:#33475a;color:#c9d3dc}.small{font-size:.9rem;color:#c9d3dc;margin:8px 0 0}a{color:#F26A1B}.when{color:#F2B84B;margin:6px 0 10px}
+.rose{position:fixed;right:-30px;bottom:-30px;width:220px;height:220px;z-index:0;pointer-events:none}
+</style></head><body><svg class="rose" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#2a4263" stroke-width="1.2"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38"/><path d="M50 4 58 42 96 50 58 58 50 96 42 58 4 50 42 42Z" fill="#1b2d44"/><path d="M50 18 54 46 82 50 54 54 50 82 46 54 18 50 46 46Z"/></g></svg><main>
 <p class="s">grab n</p><p class="b">KNOW</p>
+<span class="free">THE APP IS FREE</span>
 <h1>Get the free app</h1>
-<p>When the internet is gone, you still know what to do.</p>
-<p id="msg">Pick your device below.</p>
-<div class="dev" data-dev="ios"><span class="btn off">iPhone and iPad: coming soon to the App Store</span><p class="small">Free. No account. No ads. No tracking.</p></div>
-<div class="dev" data-dev="mac"><span class="btn off">Mac: not available yet</span></div>
-<div class="dev" data-dev="android"><span class="btn off">Android: coming soon</span></div>
-<div class="dev" data-dev="windows"><span class="btn off">Windows: coming soon</span></div>
-<div class="dev" data-dev="linux"><span class="btn off">Linux: not available yet</span></div>
-<p class="small">Not a substitute for a doctor. Call 911 first if you can. Not an official U.S. Army, FEMA or USDA product.</p>
-<p class="small">Questions: <a href="mailto:help@grabnknow.com">help@grabnknow.com</a></p>
+<p>When the internet is gone, you still know what to do. No account. No ads. No tracking.</p>
+<p class="when">The free app is on its way. We post it on this page the day it is ready. This address never changes, so a printed code or card keeps working.</p>
+<p id="msg"></p>
+<div class="dev" data-dev="ios"><span class="btn off">iPhone and iPad: coming soon</span><p class="small">From the App Store. Free.</p></div><div class="dev" data-dev="android"><span class="btn off">Android: coming soon</span><p class="small">Free.</p></div><div class="dev" data-dev="windows"><span class="btn off">Windows: coming soon</span><p class="small">Free.</p></div>
+<p class="small">Not a substitute for a doctor. Call 911 first if you can. Not an official U.S. Army, FEMA or USDA product. Not affiliated with or endorsed by any government agency.</p>
+<p class="small">Questions: <a href="mailto:help@grabnknow.com">help@grabnknow.com</a> &middot; (617) 943-1515</p>
 <script>
 (function(){var u=navigator.userAgent,p=navigator.platform||'',k='';
 if(/iPhone|iPad|iPod/.test(u)||(p==='MacIntel'&&navigator.maxTouchPoints>1))k='ios';
-else if(/Android/.test(u))k='android';else if(/Mac/.test(p))k='mac';else if(/Win/.test(p))k='windows';else if(/Linux|X11/.test(p+u))k='linux';
+else if(/Android/.test(u))k='android';else if(/Win/.test(p))k='windows';
 var d=document.querySelector('[data-dev="'+k+'"]');
-if(d){d.classList.add('me');d.parentNode.insertBefore(d,document.getElementById('msg').nextSibling);document.getElementById('msg').textContent='This looks like your device. All devices are listed below.';}})();
+if(d){d.classList.add('me');d.parentNode.insertBefore(d,document.getElementById('msg').nextSibling);document.getElementById('msg').textContent='This looks like your device.';}})();
 </script></main></body></html>
