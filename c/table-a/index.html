@@ -6,5 +6,5 @@
 <script src="/c/dest.js"></script>
 <script>(function(){var code="table-a",done=false;function go(){if(done)return;done=true;location.replace(gnkDest(code));}
 document.getElementById('go').href=gnkDest(code);
-try{fetch("https://gnk-count.go-app.workers.dev/hit?c="+code,{method:'POST',keepalive:true,mode:'cors',credentials:'omit'}).then(go,go);}catch(e){go();}
+try{fetch("https://gnk-count.go-app.workers.dev/hit?c="+code+"&m=qr",{method:'POST',keepalive:true,mode:'cors',credentials:'omit'}).then(go,go);}catch(e){go();}
 setTimeout(go,1200);})();</script></body></html>
