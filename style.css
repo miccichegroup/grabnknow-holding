@@ -282,6 +282,7 @@ a{color:#F26A1B}
 .note,.small{color:#c9d3dc}
 section{border-color:#2c4256}
 table{color:#fff}
+@media(max-width:480px){.top .wrap{flex-wrap:wrap;gap:8px}nav.menu{gap:8px 14px;justify-content:flex-start}nav.menu a{font-size:.92rem}}
 
 /* sunset top, mountain footer, people (1.1) */
 .top{position:relative;background:linear-gradient(90deg,rgba(20,32,43,.82),rgba(20,32,43,.58) 45%,rgba(20,32,43,.72)),linear-gradient(rgba(20,32,43,0) 55%,#14202B),url(/scenes/sky-strip.jpg) center/cover #14202B}
