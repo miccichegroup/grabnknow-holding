@@ -301,3 +301,6 @@ footer{position:relative;margin-top:0;padding:34px 0 230px;background:linear-gra
 .ppl a:hover img,.ppl a:focus-visible img{filter:brightness(1.12)}.ppl a:focus-visible{outline:3px solid #F26A1B;outline-offset:3px}
 @media(min-width:760px){.ppl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;overflow:visible}.ppl li{max-width:none}.ppl.n8{grid-template-columns:repeat(4,1fr);gap:14px}.ppl.n8 span{font-size:1.02rem;padding:50px 13px 12px}}
 .scene{display:block;width:100%;height:auto;border-radius:14px;object-fit:cover}
+
+/* the smoother way to the app: the menu stays on one line on a phone */
+@media(min-width:0px) and (max-width:480px){html:lang(en) nav.menu{flex-wrap:nowrap;gap:0 clamp(9px,3.4vw,16px)}html:lang(en) nav.menu a{white-space:nowrap;font-size:clamp(.74rem,3.75vw,.95rem);padding:6px 0}}
