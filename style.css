@@ -304,3 +304,6 @@ footer{position:relative;margin-top:0;padding:34px 0 230px;background:linear-gra
 
 /* the smoother way to the app: the menu stays on one line on a phone */
 @media(min-width:0px) and (max-width:480px){html:lang(en) nav.menu{flex-wrap:nowrap;gap:0 clamp(9px,3.4vw,16px)}html:lang(en) nav.menu a{white-space:nowrap;font-size:clamp(.74rem,3.75vw,.95rem);padding:6px 0}}
+
+/* the menu with Share with family */
+@media(max-width:345px){html:lang(en) nav.menu{gap:0 8px;margin-right:-14px}html:lang(en) nav.menu a{font-size:.7rem}}
