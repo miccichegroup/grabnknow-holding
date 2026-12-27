@@ -307,3 +307,13 @@ footer{position:relative;margin-top:0;padding:34px 0 230px;background:linear-gra
 
 /* the menu with Share with family */
 @media(max-width:345px){html:lang(en) nav.menu{gap:0 8px;margin-right:-14px}html:lang(en) nav.menu a{font-size:.7rem}}
+
+/* the hiker footer, fine print under it */
+footer{padding:0;margin-top:0;background:#14202B}
+.f-pic{background:linear-gradient(#14202B 0,rgba(20,32,43,.55) 22%,rgba(20,32,43,0) 46%),url(/scenes/sunset-wide.jpg) 0 58%/cover no-repeat;height:clamp(420px,42vw,560px);padding-top:30px}
+.f-pic nav{margin:0;text-shadow:0 1px 6px rgba(10,17,24,.9)}
+footer .fine{padding:16px 0 22px}
+footer .fine p{margin:0 0 6px;padding:0;border:0;background:none;border-radius:0;font-size:.82rem;line-height:1.5;opacity:.72;max-width:none}
+@media(min-width:1700px){.f-pic{background-position:0 0,0 45%}}
+@media(max-width:599px){.f-pic{background:linear-gradient(#14202B 0,rgba(20,32,43,.5) 20%,rgba(20,32,43,0) 42%),url(/scenes/sunset-phone.jpg) 0 100%/100% auto no-repeat #14202B;height:auto;aspect-ratio:900/1050}}
+@media print{.f-pic{display:none}}
