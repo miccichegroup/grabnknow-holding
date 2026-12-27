@@ -61,6 +61,18 @@ if(k!=='android')return;var s=g('how-samsung'),o=g('how-other');if(!s||!o)return
 function sam(){s.open=true;o.open=false;s.parentNode.insertBefore(s,o)}
 if(/SamsungBrowser|\bSM-|SAMSUNG/.test(u))sam();else if(n.userAgentData&&n.userAgentData.getHighEntropyValues)n.userAgentData.getHighEntropyValues(['model']).then(function(x){if(/^(SM-|SAMSUNG|Galaxy)/i.test(x.model||''))sam()},function(){})})();
 </script>
+<script>
+/* Plain counts: one number a day for "page opened" and for a tap on a download button. Nothing about you or your device goes with it. See the Privacy page. */
+(function(){var D=document,L=location,K='gnk-not-me',off=false,seen=false;
+function me(){try{if(L.hash==='#not-me'){localStorage.setItem(K,'1');var p=D.createElement('p');p.id=K;p.textContent='This browser is not counted.';if(!D.getElementById(K))D.getElementById('devs').before(p)}if(L.hash==='#count-me')localStorage.removeItem(K);off=!!localStorage.getItem(K)}catch(e){}}
+me();addEventListener('hashchange',me);
+if(!/^(www\.)?grabnknow\.com$/.test(L.hostname)||navigator.webdriver||/Headless/.test(navigator.userAgent))return;
+function hit(c){if(off)return;try{fetch('https://gnk-count.go-app.workers.dev/hit?c='+c+'&m=link',{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}).catch(function(){})}catch(e){}}
+function open(){if(!seen&&D.visibilityState==='visible'){seen=true;hit('page-download')}}
+open();D.addEventListener('visibilitychange',open);
+D.querySelectorAll('a[href$=".apk"]').forEach(function(a){a.addEventListener('click',function(){hit('tap-android')})});
+var e=D.querySelector('#gnk-early a.dl');if(e)e.addEventListener('click',function(){if(e.className==='dl')hit('tap-early')})})();
+</script>
 <footer><div class="f-pic"><div class="wrap"><nav aria-label="Footer"><a href="/download">Downloads</a><a href="/gift">Share with family</a><a href="/support">Support</a><a href="/privacy">Privacy</a></nav></div></div>
 <div class="fine"><div class="wrap"><p>For reference only. Not a substitute for a doctor. Call 911 first if you can.</p>
 <p>Not an official U.S. Army, FEMA or USDA product. Not affiliated with or endorsed by any government agency.</p>
